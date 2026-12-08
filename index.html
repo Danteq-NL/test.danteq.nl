@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Danteq – Lifttechniek &amp; Service</title>
+<meta name="description" content="Danteq is een zelfstandig lifttechnisch bedrijf uit Leiden. Service, storingen, testen en opleveren, besturing en projectondersteuning voor liftbedrijven en aannemers.">
+<meta property="og:title" content="Danteq – Lifttechniek & Service">
+<meta property="og:description" content="Zelfstandig lifttechnicus voor service, storingen, testen en projecten.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://test.danteq.nl/">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:400;font-display:swap;src:url(assets/fonts/space-grotesk-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:500;font-display:swap;src:url(assets/fonts/space-grotesk-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:swap;src:url(assets/fonts/space-grotesk-latin-700-normal.woff2) format("woff2")}
+:root{--navy:#0F1720;--blue:#2563EB;--lblue:#6EA0FF;--grey:#F7F8FA;--muted:#5B6472;--line:#E3E6EB}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Space Grotesk",Helvetica,Arial,sans-serif;color:var(--navy);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* header */
+header{background:var(--grey);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+header img{height:34px;width:auto;display:block}
+nav{display:flex;align-items:center;gap:28px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--navy)}
+nav a:hover{color:var(--blue)}
+.btn{display:inline-block;padding:12px 20px;font-weight:700;font-size:15px;text-decoration:none;border:2px solid var(--blue);transition:background .15s,color .15s}
+.btn-solid{background:var(--blue);color:#fff}
+.btn-solid:hover{background:#1D4FCC;border-color:#1D4FCC}
+.btn-ghost{color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{border-color:#fff}
+nav .btn{padding:9px 16px;color:#fff}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:var(--blue)}
+.hero .grid{position:absolute;right:-40px;top:-40px;width:55%;height:130%;opacity:.09;
+  background-image:linear-gradient(var(--lblue) 1px,transparent 1px),linear-gradient(90deg,var(--lblue) 1px,transparent 1px);background-size:32px 32px;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 55%);mask-image:linear-gradient(90deg,transparent,#000 55%)}
+.hero .wrap{position:relative;padding-top:112px;padding-bottom:120px}
+.eyebrow{font-size:13px;font-weight:500;letter-spacing:3.5px;text-transform:uppercase;color:var(--lblue);margin:0 0 20px;display:flex;align-items:center;gap:12px}
+.eyebrow:before{content:"";width:10px;height:10px;background:var(--blue);display:inline-block}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.04;letter-spacing:-2px;margin:0 0 24px;max-width:760px}
+h1 span{color:var(--lblue)}
+.lead{font-size:19px;color:#C7CFDB;max-width:600px;margin:0 0 40px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+
+/* sections */
+section{padding:100px 0}
+.label{font-size:13px;font-weight:500;letter-spacing:3.5px;text-transform:uppercase;color:var(--blue);margin:0 0 14px}
+h2{font-size:clamp(30px,4vw,42px);line-height:1.1;letter-spacing:-1px;margin:0 0 16px}
+.intro{color:var(--muted);font-size:18px;max-width:620px;margin:0 0 56px}
+
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.card{background:#fff;padding:36px 34px 40px;position:relative}
+.card .num{font-size:13px;font-weight:700;color:var(--blue);letter-spacing:1px}
+.card h3{font-size:22px;letter-spacing:-.4px;margin:14px 0 10px}
+.card p{margin:0;color:var(--muted)}
+.card:hover{background:var(--grey)}
+.card:hover:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--blue)}
+
+.how{background:var(--grey);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;counter-reset:s}
+.step{border-top:2px solid var(--navy);padding-top:22px}
+.step h3{font-size:20px;margin:0 0 8px;letter-spacing:-.3px}
+.step h3:before{counter-increment:s;content:"0" counter(s);display:block;font-size:13px;color:var(--blue);letter-spacing:1px;margin-bottom:10px}
+.step p{margin:0;color:var(--muted)}
+
+/* contact */
+.contact{background:var(--navy);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:start}
+.contact .label{color:var(--lblue)}
+.contact .intro{color:#C7CFDB;margin-bottom:36px}
+.cbox{border:1px solid rgba(255,255,255,.14)}
+.crow{display:flex;justify-content:space-between;gap:16px;padding:20px 24px;border-bottom:1px solid rgba(255,255,255,.14);text-decoration:none}
+.crow:last-child{border-bottom:0}
+.crow span:first-child{color:#8A93A1;font-size:13px;letter-spacing:2px;text-transform:uppercase;padding-top:3px}
+.crow span:last-child{font-weight:500;font-size:17px;text-align:right}
+a.crow:hover span:last-child{color:var(--lblue)}
+
+footer{background:var(--navy);color:#8A93A1;border-top:1px solid rgba(255,255,255,.1);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:28px;padding-bottom:28px;flex-wrap:wrap}
+footer img{height:26px;display:block}
+
+.btn-wa{display:inline-flex;align-items:center;gap:9px;background:#25D366;border-color:#25D366;color:#0F1720}
+.btn-wa:hover{background:#1EBE5A;border-color:#1EBE5A}
+.wa-ico{width:20px;height:20px;flex:none}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:20;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(15,23,32,.35);transition:transform .15s}
+.wa-float:hover{transform:scale(1.06)}
+.wa-float .wa-ico{width:30px;height:30px}
+@media (prefers-reduced-motion:reduce){.wa-float{transition:none}}
+.btn-li{display:inline-flex;align-items:center;gap:9px}
+@media (max-width:820px){
+  nav a:not(.btn){display:none}
+  .services{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;gap:28px}
+  .contact .wrap{grid-template-columns:1fr;gap:40px}
+  section{padding:72px 0}
+  .hero .wrap{padding-top:80px;padding-bottom:88px}
+  .hero .grid{width:100%}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="#top" aria-label="Danteq – naar boven"><img src="assets/img/logo-light.png" alt="Danteq" width="144" height="34"></a>
+    <nav>
+      <a href="#diensten">Diensten</a>
+      <a href="#werkwijze">Werkwijze</a>
+      <a href="#contact" class="btn btn-solid">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="grid" aria-hidden="true"></div>
+    <div class="wrap">
+      <p class="eyebrow">Lifttechniek &amp; Service</p>
+      <h1>Lifttechniek die <span>gewoon werkt.</span></h1>
+      <p class="lead">Zelfstandig lifttechnicus voor service, storingen, testen en projecten. Een extra paar ervaren handen voor liftbedrijven, installateurs en aannemers.</p>
+      <div class="cta">
+        <a class="btn btn-solid" href="tel:+31611803825">Bel 06 11 80 38 25</a>
+        <a class="btn btn-wa" href="https://wa.me/31611803825?text=Hallo%20Danteq%2C%20" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 9.9 10 5.2 16 5.2s10.9 4.7 10.9 10.6S22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>WhatsApp</a>
+        <a class="btn btn-ghost" href="mailto:info@danteq.nl">info@danteq.nl</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="diensten">
+    <div class="wrap">
+      <p class="label">Diensten</p>
+      <h2>Waar ik u mee help</h2>
+      <p class="intro">Van een storing die vandaag opgelost moet worden tot een project dat strak opgeleverd moet worden.</p>
+      <div class="services">
+        <div class="card">
+          <div class="num">01</div>
+          <h3>Service &amp; storingen</h3>
+          <p>Onderhoud, storingsdiagnose en reparatie aan liftinstallaties. Snel ter plaatse en helder in wat er aan de hand is.</p>
+        </div>
+        <div class="card">
+          <div class="num">02</div>
+          <h3>Testen &amp; opleveren</h3>
+          <p>Functionele testen, inbedrijfstelling en het wegwerken van actiepunten, zodat een installatie klaar is voor oplevering.</p>
+        </div>
+        <div class="card">
+          <div class="num">03</div>
+          <h3>Besturing &amp; integratie</h3>
+          <p>Liftbesturingen, PLC's, deurbesturingen, displays en koppelingen met gebouwbeheer zoals BACnet.</p>
+        </div>
+        <div class="card">
+          <div class="num">04</div>
+          <h3>Projectondersteuning</h3>
+          <p>Tijdelijke inzet bij projecten en piekdrukte, met korte lijnen naar projectleiders, aannemers en leveranciers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="werkwijze" class="how">
+    <div class="wrap">
+      <p class="label">Werkwijze</p>
+      <h2>Kort en duidelijk</h2>
+      <p class="intro">Geen lange trajecten. U belt of mailt, ik kom en het werk wordt gedaan.</p>
+      <div class="steps">
+        <div class="step"><h3>Contact</h3><p>Bel of mail met de locatie, de installatie en wat er speelt.</p></div>
+        <div class="step"><h3>Afspraak</h3><p>We spreken de planning en het tarief af, vooraf en zonder verrassingen.</p></div>
+        <div class="step"><h3>Uitvoering</h3><p>Het werk wordt uitgevoerd en u krijgt een duidelijke terugkoppeling van wat er gedaan is.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div>
+        <p class="label">Contact</p>
+        <h2>Werk aan de lift?</h2>
+        <p class="intro">Neem direct contact op. Ik reageer meestal dezelfde dag.</p>
+        <div class="cta">
+          <a class="btn btn-solid" href="tel:+31611803825">Bel direct</a>
+          <a class="btn btn-wa" href="https://wa.me/31611803825?text=Hallo%20Danteq%2C%20" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 9.9 10 5.2 16 5.2s10.9 4.7 10.9 10.6S22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>WhatsApp</a>
+          <a class="btn btn-ghost" href="mailto:info@danteq.nl">Mail</a>
+          <a class="btn btn-ghost btn-li" href="https://www.linkedin.com/in/danny-thoma-40aa4729a" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm7 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11z"/></svg>LinkedIn</a>
+        </div>
+      </div>
+      <div class="cbox">
+        <a class="crow" href="tel:+31611803825"><span>Telefoon</span><span>06 11 80 38 25</span></a>
+        <a class="crow" href="https://wa.me/31611803825?text=Hallo%20Danteq%2C%20" target="_blank" rel="noopener"><span>WhatsApp</span><span>Stuur een bericht</span></a>
+        <a class="crow" href="mailto:info@danteq.nl"><span>E-mail</span><span>info@danteq.nl</span></a>
+        <a class="crow" href="https://www.linkedin.com/in/danny-thoma-40aa4729a" target="_blank" rel="noopener"><span>LinkedIn</span><span>Danny Thoma</span></a>
+        <div class="crow"><span>KvK</span><span>42241858</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/img/logo-dark.png" alt="Danteq" width="110" height="26">
+    <span>&copy; 2026 Danteq &middot; Lifttechniek &amp; Service &middot; Leiden</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/31611803825?text=Hallo%20Danteq%2C%20" target="_blank" rel="noopener" aria-label="Chat via WhatsApp"><svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 9.9 10 5.2 16 5.2s10.9 4.7 10.9 10.6S22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+</body>
+</html>
